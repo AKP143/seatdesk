@@ -1,0 +1,81 @@
+:root {
+  --bg: #f4f6fa;
+  --card: #ffffff;
+  --ink: #1d2433;
+  --muted: #5b6577;
+  --accent: #d84e55;
+  --accent-dark: #b73a41;
+  --border: #dde2ec;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 24px;
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.brand { font-size: 1.3rem; font-weight: 700; }
+
+.login-form { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.container { max-width: 1000px; margin: 0 auto; padding: 24px 16px; }
+
+.search-form { display: flex; flex-wrap: wrap; gap: 8px; }
+
+input {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.search-form input { flex: 1 1 160px; }
+
+button {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button:hover { background: #000000; }
+
+.message { min-height: 1.4em; margin: 16px 0; font-weight: 600; }
+
+#trip-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.trip-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.trip-card h3 { margin: 0 0 8px; }
+.trip-card p { margin: 4px 0; color: var(--muted); }
+
+.book-btn { margin-top: 10px; width: 100%; background: var(--accent); }
+.book-btn:hover { background: var(--accent-dark); }
+
+.empty { grid-column: 1 / -1; color: var(--muted); }

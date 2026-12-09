@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SeatDesk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <span class="brand">SeatDesk</span>
+    <form id="login-form" class="login-form">
+      <input type="email" id="email" name="email" placeholder="Email" autocomplete="username">
+      <input type="password" id="password" name="password" placeholder="Password" autocomplete="current-password">
+      <button type="submit">Sign in</button>
+    </form>
+  </nav>
+
+  <main class="container">
+    <h1>Find a bus</h1>
+    <form id="search-form" class="search-form">
+      <input type="text" id="origin" name="origin" placeholder="From (e.g. Pune)">
+      <input type="text" id="destination" name="destination" placeholder="To (e.g. Goa)">
+      <input type="text" id="max-fare" name="max-fare" placeholder="Max fare (INR)">
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="message" class="message"></p>
+    <section id="trip-list"></section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
